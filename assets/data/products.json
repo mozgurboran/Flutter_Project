@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Kablosuz Kulaklık",
+    "category": "Elektronik",
+    "price": 1299.0,
+    "description": "Günlük kullanım için hafif, pratik ve yüksek ses kalitesine sahip kablosuz kulaklık.",
+    "imagePath": "assets/images/product_1.png",
+    "rating": 4.7
+  },
+  {
+    "id": 2,
+    "title": "Akıllı Saat",
+    "category": "Giyilebilir Teknoloji",
+    "price": 2199.0,
+    "description": "Adım takibi, bildirimler ve temel sağlık verileri için modern akıllı saat modeli.",
+    "imagePath": "assets/images/product_2.png",
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "title": "Bluetooth Hoparlör",
+    "category": "Ses Sistemleri",
+    "price": 899.0,
+    "description": "Taşınabilir yapısı ve güçlü ses çıkışıyla müzik dinleme deneyimini kolaylaştırır.",
+    "imagePath": "assets/images/product_3.png",
+    "rating": 4.6
+  },
+  {
+    "id": 4,
+    "title": "Mekanik Klavye",
+    "category": "Bilgisayar Aksesuarı",
+    "price": 1599.0,
+    "description": "Yazılım geliştirme, oyun ve günlük kullanım için konforlu mekanik klavye.",
+    "imagePath": "assets/images/product_4.png",
+    "rating": 4.8
+  },
+  {
+    "id": 5,
+    "title": "Oyuncu Mouse",
+    "category": "Bilgisayar Aksesuarı",
+    "price": 749.0,
+    "description": "Ergonomik tasarımı ve hassas sensörüyle oyun ve üretkenlik odaklı mouse.",
+    "imagePath": "assets/images/product_5.png",
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "title": "Laptop Standı",
+    "category": "Ofis Ürünü",
+    "price": 549.0,
+    "description": "Çalışma masasında daha düzenli ve ergonomik bir kullanım için ayarlanabilir stand.",
+    "imagePath": "assets/images/product_6.png",
+    "rating": 4.3
+  }
+]
